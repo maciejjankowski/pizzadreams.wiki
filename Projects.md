@@ -1,11 +1,11 @@
 # Projects for Pizza Dreams Software House 
-If you're looking for something simpler try [[Introductory coding assignments]]
+If you're looking for something simpler try [Introductory coding assignments](https://github.com/maciejjankowski/learn-to-code/wiki/Introductory-coding-assignments)
 
 ##  IMPORTANT - These projects seem big and complicated, BUT...
 * You should already know how to code and how to structure your application
 * You will get mentors assistance
 * Most of the stuff is much easier than it seems and has been done before
-* You will find [[Useful pieces]] here
+* You will find [Useful pieces](https://github.com/maciejjankowski/learn-to-code/wiki/Useful-pieces) here
 * [[Rules]]
 
 Those projects should take from 1 to 4 weeks.
