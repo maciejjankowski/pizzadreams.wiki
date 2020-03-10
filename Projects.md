@@ -26,17 +26,17 @@ Those 3 are the easy ones:
 ## 🍕 Pizzadreamssoftware.com landing page
 ## 🍕 Sagarmathanepal.pl landing page
 
-## 🍕 Web-based synthesizer controller
+##  Web-based synthesizer controller
 This is an easy one. Control the synthesizer with buttons and sliders. Some CSS and Javascript is needed.
 
-## 🍕 Web application for transforming pictures into sounds (crazy and exciting!)
+##  Web application for transforming pictures into sounds (crazy and exciting!)
 
 # The rest
 
-## 🍕💸 [Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
+## 🍕 [Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
 Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
 
-## 🍕💸 Pricing calculator for the movers company (przeprowadzki)
+## Pricing calculator for the movers company (przeprowadzki)
 
 Wycena zleceń do przeprowadzki 
 Opis co, skąd dokąd, ilość, zdjęcia 
@@ -48,7 +48,15 @@ Trasy, czas przejazdu, załadunku
 Pro tipy 
 Kartony 
 
+## Google calendar integrations
+* turn off appointment slots
+* holiday calendar - email notification with weekly plan
+* booked appointment slots from multiple people into *daily agenda* view
 
+## Markdown wiki processor
+* fix links in months
+* add tags
+* create pages for new months
 
 ## 🍕💸 [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
@@ -110,7 +118,7 @@ Imagine a coding competition where you have to complete quests. This app keeps s
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
 
 
-# In progress
+# Looking for volunteers:
 ## 🍕💸[[HR buddy]] [repo](https://github.com/kMatejak/hr-buddy)
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
