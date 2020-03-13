@@ -39,14 +39,11 @@ Habit-forming tool. Enter things you want to do in given intervals and the app w
 ## Pricing calculator for the movers company (przeprowadzki)
 
 Wycena zleceń do przeprowadzki 
-Opis co, skąd dokąd, ilość, zdjęcia 
-
-Piętro, winda, ile osób potrzeba, co, jak zapakowane
-
-Trasy, czas przejazdu, załadunku 
-
-Pro tipy 
-Kartony 
+* Opis co, skąd dokąd, ilość, zdjęcia 
+* Piętro, winda, ile osób potrzeba, co, jak zapakowane
+* Trasy, czas przejazdu, załadunku 
+* Pro tipy 
+* Kartony 
 
 ## Google calendar integrations
 * turn off appointment slots
