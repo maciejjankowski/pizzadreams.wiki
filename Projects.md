@@ -60,8 +60,7 @@ Essentially - notifications for google calendar - it can send emails and sms to 
 ## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress.
 ## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
-
-## 🍕💸  booking.com ale dla sal konferencyjnych i warsztatowych (specyficzne kryteria filtrowania)
+## 🍕sli.do alternative - asking questions and raising hands for online meetings
 ## 🍕 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
 ## 🍕[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
 ### Difficulty & Time involvement
