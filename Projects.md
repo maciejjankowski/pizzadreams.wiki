@@ -14,6 +14,8 @@ Those projects should take from 1 to 4 weeks.
 * Projects marked with 💸 include either profit sharing or a fixed price remuneration, each discussed individually
 
 # Pet projects list (sorted by priority)
+
+
 Those 3 are the easy ones: 
 * Select a template from the provided list to pick the best layout
 * chop the HTML file into blocks (components)
@@ -127,3 +129,6 @@ A simplified clone of kahoot quiz. It does not need a fancy editor, because it w
 Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
 
 
+# need something different?
+* talk to us
+* or check out [Startup ideas, delivered daily.](https://www.billiondollarstartupideas.com/)
