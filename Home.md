@@ -5,3 +5,5 @@ Welcome to the pizzadreams wiki!
 [[Rules]]
 
 [[Projects]]
+
+[[Tasks]]
