@@ -16,8 +16,6 @@ If you're looking for something simpler try [Introductory coding assignments](ht
 * Upload to the server
 * Celebrate with 🍕
 
----
-
 ## Those projects should take from 1 to 4 weeks.
 
 ## Projects marked with 🍕
@@ -25,11 +23,14 @@ include 1 free pizza on the demo day for every present contributing team member 
 ## Projects marked with 💸
 include either profit sharing or a fixed price remuneration, each discussed individually
 
-## Pet projects list (sorted by priority)
-
----
-
 # Pizza Dreams To Takeaway Projects
+
+## 🍕🍕🍕 Pizza Dreams Project List
+* this list as a web app
+* sorting by columns: project difficulty, project time estimation, date added, last commit or wiki edit, estimated business value
+* searching: show me projects dony in dotnet, python, pure js
+* voting on projects
+* adding all crazy ideas by Pizza Dreams Community [Startup ideas, delivered daily.](https://www.billiondollarstartupideas.com/) 
 
 ## 🍕💸 plywood4retail.com landing page
 
