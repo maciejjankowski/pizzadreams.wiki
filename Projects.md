@@ -30,6 +30,7 @@ include either profit sharing or a fixed price remuneration, each discussed indi
 * sorting by columns: project difficulty, project time estimation, date added, last commit or wiki edit, estimated business value
 * searching: show me projects dony in dotnet, python, pure js
 * voting on projects
+* workflow/pileline: before someone can add project to list, thy should answer fundmental questions: simmilar projects, business model. Projects should be curated by PD staff before moving from waiting list to main list
 * adding all crazy ideas by Pizza Dreams Community [Startup ideas, delivered daily.](https://www.billiondollarstartupideas.com/) 
 
 ## 🍕💸 plywood4retail.com landing page
