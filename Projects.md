@@ -25,7 +25,9 @@ Those 3 are the easy ones:
 * Celebrate with 🍕
 
 ## 🍕💸 plywood4retail.com landing page
+
 ## 🍕 Pizzadreamssoftware.com landing page
+
 ## 🍕 Sagarmathanepal.pl landing page
 
 ##  Web-based synthesizer controller
@@ -59,14 +61,21 @@ Wycena zleceń do przeprowadzki
 
 ## 🍕💸 [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
+
 ## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress.
+
 ## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
+
 ## 🍕sli.do alternative - asking questions and raising hands for online meetings
+
 ## 🍕 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
+
 ## 🍕[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
+
 ### Difficulty & Time involvement
 5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
+
 ### Description
 Tell stories over email/SMS - prepare episodes and send them at time intervals to your mailing list.
 
@@ -75,15 +84,9 @@ Tell stories over email/SMS - prepare episodes and send them at time intervals t
 ## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## 🍕💸 [back office ERP](https://github.com/maciejjankowski/mocherp)
-System wspomagający sprzedaż w platformach multi-ikomers.
-* integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
-* mailowanie o statusach zamówień
-* integracja z serwisami kurierskimi
-* panel dostawcy: pobieranie zamówień do wykonania
-* panel klienta: podgląd statusu zamówienia
 ## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
 Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
+
 ## 🍕 Boxed lunches delivery management
 Easy one. You will get support with the calendar module from another team.
 
@@ -100,10 +103,8 @@ Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla free
 ## 🍕[czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
 Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-
 ## 🍕[Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 Play two youtube videos side by side and mix their volume with a slider.
-
 
 ## "[Capture the flag](https://github.com/maciejjankowski/lets-play-a-game)"
 Imagine a coding competition where you have to complete quests. This app keeps scores for all participants by checking if their code conforms to requirement.
@@ -112,11 +113,9 @@ Imagine a coding competition where you have to complete quests. This app keeps s
 ### Description
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
 
-
 # Looking for volunteers:
 ## 🍕💸[[HR buddy]] [repo](https://github.com/kMatejak/hr-buddy)
 Aplikacja do zarządzania procesem rekrutacji dla MSP
-
 
 ## 🍕[Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
 ### Description
@@ -124,7 +123,6 @@ A simplified clone of kahoot quiz. It does not need a fancy editor, because it w
 
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard) [backend repo](https://github.com/magg666/dashboard-django) [frontend repo](https://github.com/magg666/dashboard-react)
 Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
-
 
 # need something different?
 * talk to us
