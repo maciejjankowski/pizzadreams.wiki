@@ -75,8 +75,6 @@ Tell stories over email/SMS - prepare episodes and send them at time intervals t
 ## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## 🍕[uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
-
 ## 🍕 Hotel booking system
 ## 🍕💸 [back office ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
