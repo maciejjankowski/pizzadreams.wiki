@@ -1,28 +1,35 @@
 # Projects for Pizza Dreams Software House 
 If you're looking for something simpler try [Introductory coding assignments](https://github.com/maciejjankowski/learn-to-code/wiki/Introductory-coding-assignments)
 
-##  IMPORTANT - These projects seem big and complicated, BUT...
+## IMPORTANT - These projects seem big and complicated, BUT...
 * You should already know how to code and how to structure your application
 * You will get mentors assistance
 * Most of the stuff is much easier than it seems and has been done before
 * You will find [Useful pieces](https://github.com/maciejjankowski/learn-to-code/wiki/Useful-pieces) here
 * [[Rules]]
 
-Those projects should take from 1 to 4 weeks.
-
-* Projects marked with 🍕 include 1 free pizza on the demo day for every present contributing team member while the project is running
-* Projects marked with 💸 include either profit sharing or a fixed price remuneration, each discussed individually
-
-# Pet projects list (sorted by priority)
-
-
-Those 3 are the easy ones: 
+## Those 3 are the easy ones: 
 * Select a template from the provided list to pick the best layout
 * chop the HTML file into blocks (components)
 * pick some nice stock photos
 * create a simple CMS to enter texts or use static site generator: [gatsby](https://www.gatsbyjs.org/), [jekyll](https://jekyllrb.com/) or [hugo](https://gohugo.io/)
 * Upload to the server
 * Celebrate with 🍕
+
+---
+
+## Those projects should take from 1 to 4 weeks.
+
+## Projects marked with 🍕
+include 1 free pizza on the demo day for every present contributing team member while the project is running
+## Projects marked with 💸
+include either profit sharing or a fixed price remuneration, each discussed individually
+
+## Pet projects list (sorted by priority)
+
+---
+
+# Pizza Dreams To Takeaway Projects
 
 ## 🍕💸 plywood4retail.com landing page
 
