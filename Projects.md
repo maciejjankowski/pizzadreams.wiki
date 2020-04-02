@@ -28,7 +28,7 @@ include either profit sharing or a fixed price remuneration, each discussed indi
 ## 🍕🍕🍕 Pizza Dreams Project List
 * this list as a web app
 * sorting by columns: project difficulty, project time estimation, date added, last commit or wiki edit, estimated business value
-* searching: show me projects dony in dotnet, python, pure js
+* searching: show me projects done in dotnet, python, pure js
 * voting on projects
 * workflow/pileline: before someone can add project to list, thy should answer fundmental questions: simmilar projects, business model. Projects should be curated by PD staff before moving from waiting list to main list
 * adding all crazy ideas by Pizza Dreams Community [Startup ideas, delivered daily.](https://www.billiondollarstartupideas.com/) 
@@ -36,8 +36,6 @@ include either profit sharing or a fixed price remuneration, each discussed indi
 ## 🍕💸 plywood4retail.com landing page
 
 ## 🍕 Pizzadreamssoftware.com landing page
-
-## 🍕 Sagarmathanepal.pl landing page
 
 ##  Web-based synthesizer controller
 This is an easy one. Control the synthesizer with buttons and sliders. Some CSS and Javascript is needed.
@@ -71,10 +69,10 @@ Wycena zleceń do przeprowadzki
 ## 🍕💸 [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
 
-## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
+## [Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress.
 
-## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
+## [Kudos Box](https://github.com/maciejjankowski/kudos-box)
 
 ## 🍕sli.do alternative - asking questions and raising hands for online meetings
 
@@ -90,35 +88,35 @@ Tell stories over email/SMS - prepare episodes and send them at time intervals t
 
 ## 🍕 online medical survey app - make the survey work on mobile and generate QR code with the results (easy) [example form](http://3gdentist.eu/wp-content/uploads/2015/05/ANKIETA.pdf)
 
-## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
+## [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
+## [lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
 Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
 
-## 🍕 Boxed lunches delivery management
+##  Boxed lunches delivery management
 Easy one. You will get support with the calendar module from another team.
 
-## 🍕 Livechat alternative
+##  Livechat alternative
 You notice those tiny chat windows where you can speak to an agent popping up when you visit some pages, right? You can build it and it's not that hard!
 
-## 🍕[Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
+## [Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
 Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla freelancerów w poszukiwaniu ciekawych ofert
 * możliwość zapisywania ofert z różnych serwisów
 * możliwość konfigurowania nowych serwisów do pobierania danych
 * obsługa facebook groups
 * serwisy: oferia, olx, facebook groups, facebook marketplace
 
-## 🍕[czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
+## [czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
 Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-## 🍕[Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
+## [Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 Play two youtube videos side by side and mix their volume with a slider.
 
 ## "[Capture the flag](https://github.com/maciejjankowski/lets-play-a-game)"
 Imagine a coding competition where you have to complete quests. This app keeps scores for all participants by checking if their code conforms to requirement.
 
-## 🍕[Video learning platform](https://github.com/maciejjankowski/video-learning-platform)
+## [Video learning platform](https://github.com/maciejjankowski/video-learning-platform)
 ### Description
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
 
@@ -126,7 +124,7 @@ Simple video learning view. List of courses and lessons. Each lesson contains a 
 ## 🍕💸[[HR buddy]] [repo](https://github.com/kMatejak/hr-buddy)
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
-## 🍕[Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
+## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
 ### Description
 A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
 
