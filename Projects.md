@@ -1,7 +1,7 @@
 # Projects for Pizza Dreams Software House 
 If you're looking for something simpler try [Introductory coding assignments](https://github.com/maciejjankowski/learn-to-code/wiki/Introductory-coding-assignments)
 
-## IMPORTANT - These projects seem big and complicated, BUT...
+## 🍥IMPORTANT - These projects seem big and complicated, BUT...
 * You should already know how to code and how to structure your application
 * You will get mentors assistance
 * Most of the stuff is much easier than it seems and has been done before
