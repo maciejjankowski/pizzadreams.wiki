@@ -133,6 +133,10 @@ A simplified clone of kahoot quiz. It does not need a fancy editor, because it w
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard) [backend repo](https://github.com/magg666/dashboard-django) [frontend repo](https://github.com/magg666/dashboard-react)
 Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
 
+## plant care app - AI recognition, enter your plants, get info how to care for them 
+
+## AI lodówka - rozpoznaje produkty w lodówce, podaje listę dań możliwych do zrobienia, robi listę zakupów czego brakuje co się kończy 
+
 # need something different?
 * talk to us
 * or check out [Startup ideas, delivered daily.](https://www.billiondollarstartupideas.com/)
